@@ -1,0 +1,434 @@
+/*Default base styles */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    background-color: #ffffff;
+    color: #1c1c1c;
+}
+
+h2 {
+    color: #046307;
+    font-size: 1.875rem;
+    font-family: serif;
+}
+
+h3 {
+   font-size: 1.125rem;
+   font-family: sans-serif; 
+}
+
+h4 {
+    font-size: 1.25rem;
+    font-family: sans-serif;
+    color: #50C878;
+}
+
+p {
+    font-size: 1rem;
+    font-family: Arial;
+    color: #333333;
+}
+
+button, .btn {
+    background-color: #50c878; 
+    color: #ffffff;
+    padding: 0.625em 1.25em;
+    border: none;
+    border-radius: 0.375em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover, .btn:hover {
+    background-color: #046307; 
+}
+
+/*Navigation section*/
+#navigation {
+    list-style: none;
+    max-width: 90%;
+    width: 100%;
+    margin: 0 auto;  
+    background-color: #ffffff;
+    padding: 0;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+}
+
+
+.currentPage {
+    color: #046307;
+    text-decoration: underline;
+}
+
+#topLevelLinks{
+    position: absolute; 
+    width: 35%; 
+    top: 5rem; 
+    left: 16rem;
+}
+
+#topLevelLinks li{
+    display: inline-block;
+    padding: 1.25em 0.625em;
+}
+
+
+#topLevelLinks a {
+    color: #50c878;
+    text-decoration: none;
+    padding: 0;
+}
+
+#topLevelLinks a:hover {
+    color: #046307;
+}
+
+/* Hero Section*/
+.heroSection {
+    position: relative;
+    text-align: center;
+    background-color: #ffffff;
+    padding: 1rem;
+    min-height: 60vh;
+}
+
+.heroSection img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/*meal section*/ 
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.menu-item img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Customer testimonals*/
+#box1, #box2, #box3{
+    float: left;
+    width: 30%;
+    min-width: 15rem;
+    height: 150px; 
+    background-color: #c0c0c0;
+    border: solid medium gray;
+    border-radius: 2rem;
+    padding: 1.5em;
+    margin: 1em;
+}
+
+#testimonals::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+#testimonals {
+    margin-bottom: 40px;
+}
+
+/*Footer section*/
+footer {
+    background-color: #50C878; 
+    padding: 1.25rem;
+    color: #ffffff; 
+    text-align: center;
+}
+
+#bottomLevelLinks li {
+    display: inline-block;
+    padding-left: 3.5rem;
+}
+
+#bottomLevelLinks a {
+    color: #ffffff; 
+    text-decoration: none;
+    padding-left: 0.3125rem;
+}
+
+#bottomLevelLinks a:hover {
+    color: #046307; 
+}
+
+.footerInfo {
+    text-align: center;
+}
+
+/*About us*/
+/*Mission, Vision, and Values*/
+#cardPoition {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+#cards {
+    background: #f9f9f9;
+    border-radius: 0.625rem;
+    padding: 1.25rem;
+    width: 15.625rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+#cards:hover {
+    transform: translateY(-0.3125rem);
+}
+
+/*team members*/
+#team {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.25rem;
+    margin-top: 1.25rem;
+}
+
+#teamMember {
+    text-align: center;
+}
+
+#teamMember img {
+    width: 9.375rem;
+    height: 9.375rem;
+    border-radius: 1.25rem;
+    margin-bottom: 0.625rem;
+
+}
+
+/*Contact Us*/
+#contactInfo {
+    background: #ffffff;
+    padding: 1.25rem 1.875rem;
+    border-radius: 0.625rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 31.25rem;
+    margin-bottom: 1.875rem;
+   
+}
+
+/*Gallery*/
+#gallery {
+    padding: 2.5rem;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+#corporate, #anniversary, #birthday, #graduations, #holiday, #wedding {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.25rem;
+    margin-top: 1.25rem;
+}
+
+#corporate h4, #anniversary h4, #birthday h4, #graduations h4, #holiday h4, #wedding h4 {
+    text-align: left;
+}
+
+#gallery1 img, #gallery2 img, #gallery3 img, #gallery4 img, #gallery5 img, #gallery6 img {
+    width: 100%;
+    height: 80%;
+    border-radius: 0.625rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+/*Menu*/
+.breakfastMenu, .dinnerMenu, .lunchMenu {
+    padding: 2.5rem;
+    text-align: center;
+    background-color: #fafafa;
+    gap: 1.25rem;
+}
+
+.item {
+    display: inline-block;
+    width: 17.5rem;
+    background: #fff;
+    border-radius: 0.75rem;
+    margin: 0.9375rem;
+    padding: 0.9375rem;
+    text-align: left;
+    vertical-align: top;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item img {
+    width: 100%;
+    height: 11.25rem;
+    border-radius: 0.625rem;
+    margin-bottom: 0.625rem;
+}
+
+/*Services*/
+#events {
+    text-align: center;
+}
+
+#events img {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 180px;
+    margin-bottom: 10px;
+}
+#packaging {
+    padding: 40px;
+    text-align: center;
+    background-color: #fafafa;
+    gap: 20px;
+}
+#packageItem {
+    display: inline-block;
+    background-color: #fff;
+    border-radius: 12px;
+    width: 280px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    
+}
+
+#packageItem img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+/*Responsive Design*/
+/*Tablet*/
+@media (max-width: 768px) {
+    body {
+        font-size: 0.95rem;
+    }
+
+    #navigation {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+    }
+
+    #topLevelLinks {
+        position: relative;
+        width: 100%;
+        top: auto;
+        left: auto;
+    }
+
+    #topLevelLinks li {
+        display: block;
+        padding: 0.75em 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .heroSection {
+        padding: 1rem;
+    }
+
+    .heroSection img {
+        max-height: 300px;
+        object-fit: cover;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #box1, #box2, #box3 {
+        width: 45%;
+        float: none;
+        margin: 0.5em auto;
+    }
+
+    #team {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #teamMember img {
+        width: 7rem;
+        height: 7rem;
+    }
+
+    #contactInfo {
+        width: 100%;
+    }
+
+    #corporate, #anniversary, #birthday, #graduations, #holiday, #wedding {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #packageItem {
+        width: 45%;
+        margin-bottom: 1rem;
+    }
+}
+
+/*Mobile screens */
+@media (max-width: 480px) {
+    body {
+        font-size: 0.875rem;
+    }
+
+    #navigation {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    #topLevelLinks {
+        width: 100%;
+        text-align: center;
+    }
+
+    #topLevelLinks li {
+        display: block;
+        padding: 0.75em 0;
+    }
+
+    #topLevelLinks a {
+        display: block;
+        width: 100%;
+    }
+
+    .heroSection img {
+        height: auto;
+        max-height: 200px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #box1, #box2, #box3 {
+        width: 100%;
+        margin: 0.5em 0;
+    }
+
+    #team {
+        grid-template-columns: 1fr;
+    }
+
+    #teamMember img {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    #corporate, #anniversary, #birthday, #graduations, #holiday, #wedding {
+        grid-template-columns: 1fr;
+    }
+
+    #packageItem {
+        width: 100%;
+    }
+}
