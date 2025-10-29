@@ -39,13 +39,13 @@ Objectives:
 
 # 6 Timeline Milestones
 ## Part 1
-![alt text](image-1.png)
+![alt text](_images/image-1.png)
 
 ## Part 2
-![alt text](image-2.png)
+![alt text](_images/image-2.png)
 
 ## Part 3
-![alt text](image-3.png)
+![alt text](_images/image-3.png)
 
 # 7 Part 1 Details
 In part 1 i have created the base structure of the website using Html. I added semantic elements like header, nav, main, and footer. I created web pages such as home, about us, contact details, gallery, menu and the services page. i inserted headings, paragraphs, lists and links to outline the content.
@@ -54,17 +54,27 @@ In part 1 i have created the base structure of the website using Html. I added s
 I applied CSS styles to the HTML code. i defined the base styles such as color and fonts. I styled the navigation bar, headings, paragraphs, and lists. i added responsive design with media queries to make it more mobile and tablet friendly. Used CSS classes and IDs to apply consistent styling.
 Enhanced visuals with colors, typography, and spacing. as well as applied hovers effects, transitions, and flex and grid layouts.
 # 9 Sitemap
-![alt text](image.png)
+![alt text](_images/image.png)
 # 10 Changelog
-## 10.1 Content Added
+## 10.1 Content Added 
+### Content Added In Part 2
 * in the index.html web page a customer testimonal section has been added, as well as a services overview section and a why choose us section.
 * in the about us page the values section has been added as well as a team members section with images of the main team members
 * in the gallery page more images has been to this page and they have been sorted out to different categorys such as corporate, bithdays, annivarsaries, weddings, holidays, and graduation events
 * in the menu page previously it come with the meal information included the name, meal ingrediants, flavour, and price. Now the the meal information includes lables such as the Name, Description which basically lists the ingredients, catergory section places the in the different catergory such as lunch, breakfast, dinner(starters), dinner(slides), dinner(main), and dinner(desserts).
 * semantic tags such article and section has been included to ensure that the structure of the code is clean
 * Selectors such as "id" and "class" has been added to ensure to use the external style sheet effiently
-## 10.2 Content Removed
+### Content Added In Part 3
+* Responsiveness code for both tablet and phone has been added for the contect web page
+* CSS code for the testimonal section has been changed to look more like the cards in the about page,"Mission, Vision, and Values"
+* In the services page the image under the heading "Events we cater for" and "Other services" has been placed to the left while the text has been placed to the right
+* I used appropriate pseudo-class CSS operators such as link, visited, hover, active and focus BUT ONLY IN THE TOP NAVIGATION LINKS
+## 10.2 Content Removed 
+### Content Removed in Part 2
 * in the footer section some links were broken. this links were "feedback" and "bookings" they have been removed
+### Content Removed in Part 3 Based on part 2 feedback
+* I removed all the images in root folder and saved them in the "_images" folder
+
 # References
 Canva (2025) Logo created using Canva. [online] Available at:https://www.canva.com/ [Accesses on 21Aug 2025]
 
