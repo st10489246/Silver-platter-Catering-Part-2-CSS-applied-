@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Silver platter catering | Gallery</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 </head>
 <body>
     <header>
@@ -26,8 +27,16 @@
         <section id="gallery">
             <h2>Gallery</h2>
             <h3>Check out the events we catered for:</h3>
+            <div class="galleryTabs">
+                <button class="tabBtn active" data-tab="corporate">Corporate Events</button>
+                <button class="tabBtn" data-tab="anniversary">Anniversary Events</button>
+                <button class="tabBtn" data-tab="birthday">Birthday Events</button>
+                <button class="tabBtn" data-tab="graduations">Graduation Events</button>
+                <button class="tabBtn" data-tab="holiday">Holiday Events</button>
+                <button class="tabBtn" data-tab="wedding">Wedding Events</button>
+            </div>
 
-            <div id="corporate">
+            <div id="corporate" class="tabContent active">
                 <h4>Corporate Events</h4>
                 <div id="gallery1">
                     <img src="_images/_gallery/corporate.jpeg" alt="event 1">
@@ -45,99 +54,99 @@
                     <img src="_images/_gallery/corporate5.jpg" alt="event 5">
                 </div>
             </div>
-            <div id="anniversary">
+            <div id="anniversary" class="tabContent">
                 <h4>Anniversary Events</h4>
-                <div id="gallery2">
+                <div id="gallery1">
                     <img src="_images/_gallery/anniversary.png" alt="event 6">
                 </div>
-                <div id="gallery2">
+                <div id="gallery1">
                     <img src="_images/_gallery/anniversary1.jpg" alt="event 7">
                 </div>
-                <div id="gallery2">
+                <div id="gallery1">
                     <img src="_images/_gallery/anniversary2.jpeg" alt="event 8">
                 </div>
-                <div id="gallery2">
+                <div id="gallery1">
                     <img src="_images/_gallery/anniversary3.png" alt="event 9">
                 </div>
-                <div id="gallery2">
+                <div id="gallery1">
                     <img src="_images/_gallery/anniversary4.jpeg" alt="event 10">
                 </div>
-                <div id="gallery2">
+                <div id="gallery1">
                     <img src="_images/_gallery/anniversary5.jpg" alt="event 11">
                 </div>
             </div>
-            <div id="birthday">
+            <div id="birthday" class="tabContent">
                 <h4>Birthday Events</h4>
-                <div id="gallery3">
+                <div id="gallery1">
                     <img src="_images/_gallery/birthdays.jpeg" alt="event 12">
                 </div>
-                <div id="gallery3">
+                <div id="gallery1">
                     <img src="_images/_gallery/birthday2.jpeg" alt="event 13">
                 </div>
-                <div id="gallery3">
+                <div id="gallery1">
                     <img src="_images/_gallery/birthday3.jpeg" alt="event 14">
                 </div>
-                <div id="gallery3">
+                <div id="gallery1">
                     <img src="_images/_gallery/birtday4.jpg" alt="event 15">
                 </div>
-                <div id="gallery3">
+                <div id="gallery1">
                     <img src="_images/_gallery/bithday5.jpeg" alt="event 16">
                 </div>
             </div>
-            <div id="graduations">
+            <div id="graduations" class="tabContent">
                 <h4>Graduation Events</h4>
-               <div id="gallery4">
+               <div id="gallery1">
                     <img src="_images/_gallery/graduations.jpg" alt="event 17">
                </div> 
-               <div id="gallery4">
+               <div id="gallery1">
                     <img src="_images/_gallery/graduations2.jpeg" alt="event 18">
                </div>
-               <div id="gallery4">
+               <div id="gallery1">
                     <img src="_images/_gallery/graduations3.jpeg" alt="event 19">
                </div>
-               <div id="gallery4">
+               <div id="gallery1">
                     <img src="_images/_gallery/corporate4.jpeg" alt="event 20">
                </div>
-               <div id="gallery4">
+               <div id="gallery1">
                     <img src="_images/_gallery/graduation5.png" alt="event 21">
                </div>
             </div>
-            <div id="holiday">
+            <div id="holiday" class="tabContent">
                 <h4>Holiday Events</h4>
-                <div id="gallery5">
+                <div id="gallery1">
                     <img src="_images/_gallery/holiday.jpeg" alt="event 22">
                 </div>
-                <div id="gallery5">
+                <div id="gallery1">
                     <img src="_images/_gallery/holiday1.jpeg" alt="event 23">
                 </div>
-                <div id="gallery5">
+                <div id="gallery1">
                     <img src="_images/_gallery/holiday2.jpeg" alt="event 24">
                 </div>
-                <div id="gallery5">
+                <div id="gallery1">
                     <img src="_images/_gallery/holiday3.jpeg" alt="event 25">
                 </div>
             </div>
-            <div id="wedding">
+            <div id="wedding" class="tabContent">
                 <h4>Wedding Events</h4>
-                <div id="gallery6">
+                <div id="gallery1">
                     <img src="_images/_gallery/cake.png" alt="event 26">
                 </div>
-                <div id="gallery6">
+                <div id="gallery1">
                     <img src="_images/_gallery/garden themed.webp" alt="event 27">
                 </div>
-                <div id="gallery6">
+                <div id="gallery1">
                     <img src="_images/_gallery/green venue.jpeg" alt="event 28">
                 </div>
-                <div id="gallery6">
+                <div id="gallery1">
                     <img src="_images/_gallery/wedding1.jpeg" alt="event 29">
                 </div>
-                <div id="gallery6">
+                <div id="gallery1">
                     <img src="_images/_gallery/platter.jpeg" alt="event 30">
                 </div>
-                <div id="gallery6">
+                <div id="gallery1">
                     <img src="_images/_gallery/drinks.jpeg" alt="event 31">
                 </div>
-                <div id="gallery6">
+                <div id="gallery1">
                     <img src="_images/_gallery/mini appetizers.jpeg" alt="32">
                 </div>
             </div>
@@ -161,6 +170,24 @@
             <p>&copy; 2025 Silver Platter Catering. All Rights Reserved.</p>
         </div>     
     </footer>
+    <script>
+    $(document).ready(function() {
+    // Hide all tab contents except the active one on load
+    $('.tabContent').hide();
+    $('.tabContent.active').show();
+
+    // When a tab button is clicked
+        $('.tabBtn').click(function() {
+        $('.tabBtn').removeClass('active');
+        $(this).addClass('active');
+
+        $('.tabContent').removeClass('active').hide();
+
+        const tabToShow = $(this).data('tab');
+        $('#' + tabToShow).fadeIn().addClass('active');
+        });
+    });
+    </script>
     
 </body>
 </html>

@@ -121,6 +121,7 @@ button:hover, .btn:hover {
     display: block;
 }
 
+/*Home Screen*/
 /*meal section*/ 
 .menu-grid {
     display: grid;
@@ -280,7 +281,7 @@ footer {
     text-align: left;
 }
 
-#gallery1 img, #gallery2 img, #gallery3 img, #gallery4 img, #gallery5 img, #gallery6 img {
+#gallery1 img {
     width: 100%;
     height: 80%;
     border-radius: 0.625rem;
@@ -288,8 +289,29 @@ footer {
     transition: transform 0.3s ease;
 }
 
+.galleryTabs{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap: 0.5rem;
+}
+.galleryTabs button{
+    background-color: #14e199;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 0 5px;
+    transition: background 0.3s;
+}
+
+.galleryTabs button.active{
+    background-color: #13d44d; 
+    color: white;
+}
+
 /*Menu*/
-.breakfastMenu, .dinnerMenu, .lunchMenu {
+#breakfast, #dinner, #lunch {
     padding: 2.5rem;
     text-align: center;
     background-color: #fafafa;
@@ -314,6 +336,39 @@ footer {
     height: 11.25rem;
     border-radius: 0.625rem;
     margin-bottom: 0.625rem;
+}
+.menuTabs {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+.menuTabs button {
+    background-color: #14e199;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 0 5px;
+    transition: background 0.3s;
+}
+.menuTabs button.active {
+    background-color: #13d44d; 
+    color: white;
+}
+
+/* Tab content */
+.tabContent {
+    display: none;
+    padding: 20px;
+    animation: fadeEffect 0.5s;
+}
+.tabContent.active {
+    display: block;
+}
+/* Fade animation */
+@keyframes fadeEffect {
+    from {opacity: 0;}
+    to {opacity: 1;}
 }
 
 /*Services*/
@@ -432,6 +487,11 @@ footer {
     iframe {
         width: 100%;
     }
+
+    .tabBtn {
+        flex: 1 1 45%;
+        font-size: 0.9rem;
+    }
 }
 
 /*Mobile screens */
@@ -491,4 +551,14 @@ footer {
     #packageItem {
         width: 100%;
     }
+
+    .galleryTabs {
+        flex-direction: column;
+    }
+
+    .tabBtn {
+    width: 100%;
+    font-size: 1rem;
+    padding: 1rem;
+  }
 }

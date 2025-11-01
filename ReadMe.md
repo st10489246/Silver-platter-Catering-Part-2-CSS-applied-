@@ -69,6 +69,7 @@ Enhanced visuals with colors, typography, and spacing. as well as applied hovers
 * CSS code for the testimonal section has been changed to look more like the cards in the about page,"Mission, Vision, and Values"
 * In the services page the image under the heading "Events we cater for" and "Other services" has been placed to the left while the text has been placed to the right
 * I used appropriate pseudo-class CSS operators such as link, visited, hover, active and focus BUT ONLY IN THE TOP NAVIGATION LINKS
+* Tabs(interactive element) using JQuery have been added to Menu and and Gallery page as well as Responsiveness for both the Tablet and Mobile Application
 ## 10.2 Content Removed 
 ### Content Removed in Part 2
 * in the footer section some links were broken. this links were "feedback" and "bookings" they have been removed

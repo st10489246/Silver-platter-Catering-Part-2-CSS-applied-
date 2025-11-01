@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Silver Platter Menu page</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 </head>
 <body>
     <header>
@@ -23,7 +24,12 @@
 
     <main>
         <section id="menu">
-            <div class="breakfastMenu">
+            <div class="menuTabs">
+                <button class="tabBtn active" data-tab="breakfast">Breakfast</button>
+                <button class="tabBtn" data-tab="lunch">Lunch</button>
+                <button class="tabBtn" data-tab="dinner">Dinner</button>
+            </div>
+            <div id="breakfast" class="tabContent active">
                 <h2>Breakfast Menu</h2>
                 <article class="item">
                     <img src="_images/_menu/_breakfast/hot_chocolate.jpg" alt="hot chocolate">
@@ -116,7 +122,7 @@
                 </article>
             </div>
 
-            <div class="dinnerMenu">
+            <div id="dinner" class="tabContent">
                 <h2>Dinner</h2>
                 <article class="item">
                     <img src="_images/_menu/_dinner/spring_rolls.png" alt="rolls">
@@ -215,7 +221,7 @@
                 </article>
             </div>
 
-            <div class="lunchMenu">
+            <div id="lunch" class="tabContent">
                 <h2>Lunch Menu</h2>
                 <article class="item">
                     <img src="_images/_menu/_lunch/burgers.png" alt="Burger">
@@ -302,5 +308,21 @@
             <p>&copy; 2025 Silver Platter Catering. All Rights Reserved.</p>
         </div>    
     </footer>
+    <script>
+    $(document).ready(function() {
+        $('.tabBtn').click(function() {
+            // Remove active from all buttons
+            $('.tabBtn').removeClass('active');
+            $(this).addClass('active');
+
+            // Hide all tab contents
+            $('.tabContent').removeClass('active').hide();
+
+            // Show the selected tab
+            const tabToShow = $(this).data('tab');
+            $('#' + tabToShow).fadeIn().addClass('active'); // fade effect
+        });
+    });
+    </script>
 </body>
 </html>
