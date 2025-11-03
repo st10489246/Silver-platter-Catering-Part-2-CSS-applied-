@@ -53,6 +53,9 @@ In part 1 i have created the base structure of the website using Html. I added s
 # 8 Part 2 Details
 I applied CSS styles to the HTML code. i defined the base styles such as color and fonts. I styled the navigation bar, headings, paragraphs, and lists. i added responsive design with media queries to make it more mobile and tablet friendly. Used CSS classes and IDs to apply consistent styling.
 Enhanced visuals with colors, typography, and spacing. as well as applied hovers effects, transitions, and flex and grid layouts.
+
+# 9 Part 3 Details
+I reseached about an interactive element Known as Tabs and applied it to the gallery page, Created an interactive map using leaflet(you can view it in the contact page) as well as used lightbox in the gallery page to display images in larger view when it is clicked. i used JavaScript in the Menu Page to dynamically load content and applied a search functionality to filter content. I also applied SEO tags such as title, Meta descriptions, meta Keywords and robot to every page in the website. I also Created an enquiry form in the Services page that allow users to ask questions about the services, products or becoming a volunteer or sponser. In the Contact page i embaded a google form in the contact page were users can make a request or booking {the form can be sent to us the business}. I also maded sure these new features are responsive to mobile and tablet applications.
 # 9 Sitemap
 ![alt text](_images/image.png)
 # 10 Changelog
@@ -70,11 +73,18 @@ Enhanced visuals with colors, typography, and spacing. as well as applied hovers
 * In the services page the image under the heading "Events we cater for" and "Other services" has been placed to the left while the text has been placed to the right
 * I used appropriate pseudo-class CSS operators such as link, visited, hover, active and focus BUT ONLY IN THE TOP NAVIGATION LINKS
 * Tabs(interactive element) using JQuery have been added to Menu and and Gallery page as well as Responsiveness for both the Tablet and Mobile Application
+* SEO tags have been added to all web pages in this website
+* Created interactive maps using Leaflet to create location-based features(you can view this in the Contact page)
+* Used Google forms to 
+* Used lightbox to display images in larger view when clicked (only applied in the gallery page)
+* In the services page i created an enquiry form were users can ask questions about the business or it products and services
 ## 10.2 Content Removed 
 ### Content Removed in Part 2
 * in the footer section some links were broken. this links were "feedback" and "bookings" they have been removed
 ### Content Removed in Part 3 Based on part 2 feedback
 * I removed all the images in root folder and saved them in the "_images" folder
+* Removed Tabs in the Menu page and decided to replace it with search functionality,filter and dynamically load content(also applied responsiveness for this page)
+* Changed the CSS style for the Menu page just a bit and removed h2 tags in the menu page that were known as Dinner, Lunch, and Breakfast
 
 # References
 Canva (2025) Logo created using Canva. [online] Available at:https://www.canva.com/ [Accesses on 21Aug 2025]

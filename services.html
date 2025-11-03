@@ -4,12 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Silver Platter Catering | Services</title>
+    <meta name="description" content="Discover Silver Platter Catering’s professional services — wedding catering, corporate events, birthday parties, kids’ meals, buffet décor, packaging options, and more across Johannesburg, Gauteng.">
+    <meta name="keywords" content="Silver Platter Catering services, wedding catering, event catering Johannesburg, corporate catering South Africa, buffet setup, private dinner catering, party catering, catering packaging, décor services, Silver Platter events">
+    <meta name="robots" content="index, follow">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
         <a href="index.html">
-            <img src="_images/_logo/logo.png" alt="Business logo">
+            <img src="_images/_logo/logo.png" alt="Business logo of Silver Platter Catering">
         </a>
         <nav id="topLevelLinks">
             <ul> 
@@ -23,7 +26,7 @@
         </nav>
         
         <section class="heroSection">
-            <img src="_images/_gallery/birthdays.jpeg" alt="cake" />
+            <img src="_images/_gallery/birthdays.jpeg" alt="cake of Silver Platter Catering" />
             <div class="hero-text">
                 <h1>Fresh Flavors, Memorable Moments</h1>
                 <a href="gallery.html" class="btn">View Gallery</a>
@@ -33,7 +36,7 @@
 
     <main>
         <section id="otherServices">
-            <img src="_images/_services/anniversary_events.jpeg" alt="anniversaries">
+            <img src="_images/_services/anniversary_events.jpeg" alt="anniversaries of Silver Platter Catering">
             <div id="text">
                 <h2>Events we cater for:</h2>
                 <p>We for  caterlarge events such as <strong>weddings, birthday parties, corporate events, graduations, and anniversaries</strong></p>
@@ -46,43 +49,43 @@
         <section id="packaging">
             <h2>Packaging</h2>
             <div id="packageItem">
-                <img src="_images/_services/buffet_trays.jpeg" alt="buffet trays">
+                <img src="_images/_services/buffet_trays.jpeg" alt="buffet trays of Silver Platter Catering">
                 <p><strong>Buffet Trays</strong></p>
                 <p>For large events we us buffet trays to ensure that the food stays warm for long periods of time.</p>
             </div>
 
             <div id="packageItem">
-                <img src="_images/_services/platters.jpeg" alt="platters">
+                <img src="_images/_services/platters.jpeg" alt="platters of Silver Platter Catering">
                 <p><strong>Platters</strong></p>
                 <p>We also provide platters if you would want that instead.</p>
             </div>
 
             <div id="packageItem">
-                <img src="_images/_services/individual_meal_boxes.jpeg" alt="individual meal boxes">
+                <img src="_images/_services/individual_meal_boxes.jpeg" alt="individual meal boxes of Silver Platter Catering">
                 <p><strong>Individual Meal Boxes</strong></p>
                 <p>These are used to place pastries, sandwiches and non-oily foods if you are looking for an individual meal</p>
             </div>
 
             <div id="packageItem">
-                <img src="_images/_services/juice_bottles.jpeg" alt="bottles">
+                <img src="_images/_services/juice_bottles.jpeg" alt="bottles of Silver Platter Catering">
                 <p><strong>beverage containers</strong></p>
                 <p>We provide our customers with various beverage containers such as coffee cups, plastic bottles such as the image above, and flakes to keep warm liques warm.</p>
             </div>
 
             <div id="packageItem">
-                <img src="_images/_services/mason_jars.jpeg" alt="mason jars">
+                <img src="_images/_services/mason_jars.jpeg" alt="mason jars of Silver Platter Catering">
                 <p><strong>Mason Jars</strong></p>
                 <p>Mason Jars are used to store yogurts, granola, and oats</p>
             </div>
 
             <div id="packageItem">
-                <img src="_images/_services/cutlery.jpeg" alt="cutlery">
+                <img src="_images/_services/cutlery.jpeg" alt="cutlery of Silver Platter Catering">
                 <p><strong>Cutlery</strong></p>
                 <p>We also provide plates, glasses, and cutlery for more formal events.</p>
             </div>
         </section>
         <section id="otherServices">
-            <img src="_images/_services/wedding.jpg" alt="wedding decor">
+            <img src="_images/_services/wedding.jpg" alt="wedding decor of Silver Platter Catering">
             <div id="text">
                 <h2>Other services we offer</h2>
                 <p>We also offer buffet décor setups and a serving staff. Down below is a picture of a wedding buffet decor we set up</p>
@@ -96,8 +99,32 @@
             <li>We are reliable</li>
             <li>And we bring memorable experience</li>
         </ul>
-    </main>
+        <section id="questions">
+            <h2>Enquiry Form</h2>
+            <div id="formMessage"></div>
+            <form id="enquiryForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
 
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email Address" required>
+
+                <label for="service">Type of Enquiry:</label>
+                <select id="service" name="service" required>
+                    <option value="">-- Please Select --</option>
+                    <option value="product">Product Information</option>
+                    <option value="volunteer">Volunteer</option>
+                    <option value="sponsor">Sponsorship</option>
+                </select>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" placeholder="Please include details about your enquiry..." minlength="20" required></textarea>
+
+                <button type="submit">Submit Enquiry</button>
+            </form>
+        </section>
+
+    </main>
     <footer>
         <nav id="bottomLevelLinks">
             <ul>
@@ -116,6 +143,39 @@
             <p>&copy; 2025 Silver Platter Catering. All Rights Reserved.</p>
         </div>    
     </footer>
-    
+    <script>
+        const form = document.getElementById("enquiryForm");
+        const formMessage = document.getElementById("formMessage");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault(); 
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const service = document.getElementById("service").value;
+            const message = document.getElementById("message").value.trim();
+
+            if (name === "" || email === "" || service === "" || message.length < 20) {
+                showMessage("Please fill in all fields and make sure your message is at least 20 characters.", "error");
+                return;
+            }
+
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(email)) {
+                showMessage("Please enter a valid email address.", "error");
+                return;
+            }
+
+            showMessage("Thank you, " + name + "! Your enquiry has been received. We’ll respond shortly.", "success");
+
+            form.reset();
+        });
+
+        function showMessage(text, type) {
+            formMessage.textContent = text;
+            formMessage.className = ""; 
+            formMessage.classList.add(type === "success" ? "success-message" : "error-message");
+        }
+  </script>
 </body>
 </html>

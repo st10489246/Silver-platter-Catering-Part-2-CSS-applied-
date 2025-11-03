@@ -3,13 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Silver Platter Menu page</title>
+    <title>Menu | Silver Platter Catering</title>
+    <meta name="description" content="Explore the Silver Platter Catering menu — delicious breakfast, lunch, and dinner options including pastries, ribs, curries, desserts, and more, all freshly prepared for your events.">
+    <meta name="keywords" content="Silver Platter Catering menu, catering menu, event catering South Africa, wedding catering menu, corporate catering menu, breakfast catering, lunch catering, dinner menu, desserts, Silver Platter food">
+    <meta name="robots" content="index, follow">
     <link rel="stylesheet" href="style.css">
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 </head>
 <body>
     <header>
-            <img src="_images/_logo/logo.png" alt="business logo">
+            <img src="_images/_logo/logo.png" alt="business logo of Silver Platter Catering">
         <nav id="topLevelLinks">
             <ul>
                 <li><a href="index.html">Home</a></li>
@@ -23,271 +25,272 @@
     </header>
 
     <main>
-        <section id="menu">
-            <div class="menuTabs">
-                <button class="tabBtn active" data-tab="breakfast">Breakfast</button>
-                <button class="tabBtn" data-tab="lunch">Lunch</button>
-                <button class="tabBtn" data-tab="dinner">Dinner</button>
-            </div>
-            <div id="breakfast" class="tabContent active">
-                <h2>Breakfast Menu</h2>
-                <article class="item">
-                    <img src="_images/_menu/_breakfast/hot_chocolate.jpg" alt="hot chocolate">
+        <div class="menu-controls">
+            <input type="text" id="searchBox" placeholder="Search menu...">
+            <select id="sortSelect">
+                <option value="">Sort By</option>
+                <option value="name">Name (A–Z)</option>
+                <option value="priceLow">Price (Low–High)</option>
+                <option value="priceHigh">Price (High–Low)</option>
+            </select>
+        </div>
+        <div id="menu" class="menu-grid">
+            <section id="breakfast">
+                <div class="item">
+                    <img src="_images/_menu/_breakfast/hot_chocolate.jpg" alt="hot chocolate of Silver Platter Catering">
                     <p><strong>Name:</strong> Charlie's Hot Chocolate</p>
                     <p><strong>Description:</strong> Charlie's hot chocolate is made with chocolate, hot water, and includes murshmellos</p>
                     <p><strong>Category:</strong> Breakfast</p>
                     <p><strong>R20</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_breakfast/pancake_recipe.jpg" alt="pancakes">
+                <div class="item">
+                    <img src="_images/_menu/_breakfast/pancake_recipe.jpg" alt="pancakes of Silver Platter Catering">
                     <p><strong>Name:</strong> Honey Dipped Pancakes</p>
                     <p><strong>Description:</strong> Honey dipped pancakes are fried till they produce a golden colour, then are dressed with honey, blueberries, raspberries, and a bit of cream.</p>
                     <p><strong>Category</strong> Breakfast</p>
                     <p><strong>R21</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_breakfast/granola.png" alt="granola">
+                <div class="item">
+                    <img src="_images/_menu/_breakfast/granola.png" alt="granola of Silver Platter Catering">
                     <p><strong>Name:</strong> Granola Bowl</p>
                     <p><strong>Description:</strong> Made from strawberries, blue berries, nuts, low fat yogurts, and granola this meals is refreashing and healthy.</p>
                     <p><strong>Category:</strong> Breakfast</p>
                     <p><strong>R20</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_breakfast/fruit_plater.jpg" alt="fruit">
+                <div class="item">
+                    <img src="_images/_menu/_breakfast/fruit_plater.jpg" alt="fruit of Silver Platter Catering">
                     <p><strong>Name:</strong> Fruit Platter</p>
                     <p><strong>Description:</strong> The fruit platter includes grapes, oranges, watermalon, blue berries, strawberries, peaches, and cherries and is styled beautifully on a platter.</p>
                     <p><strong>Category:</strong> Breakfast</p>
                     <p><strong>R30</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_breakfast/croissants.jpeg" alt="croissants">
+                <div class="item">
+                    <img src="_images/_menu/_breakfast/croissants.jpeg" alt="croissants of Silver Platter Catering">
                     <p><strong>Name:</strong> Croissants</p>
                     <p><strong>Description:</strong>Made with Flour, eggs, milk, yeast, sugar, salt, water, and butter, this croissants are then baked to produce a golden colour.</p>
                     <p><strong>Category:</strong> Breakfast</p>
                     <p><strong>R40</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_breakfast/vanilla_muffins.png" alt="muffins">
+                <div class="item">
+                    <img src="_images/_menu/_breakfast/vanilla_muffins.png" alt="muffins of Silver Platter Catering">
                     <p><strong>Name:</strong> Vanilla Muffins</p>
                     <p><strong>Description:</strong> flour, Vanilla extract, baking soda, Backing powder, butter, suger, eggs, and milk are the key ingrediants to making Vanilla Muffins to taste really good.</p>
                     <p><strong>Flavour:</strong> Sweet</p>
                     <p><strong>R25</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_breakfast/french_toast.jpg" alt="toast">
+                <div class="item">
+                    <img src="_images/_menu/_breakfast/french_toast.jpg" alt="toast of Silver Platter Catering">
                     <p><strong>Name:</strong> French Toast</p>
                     <p><strong>Description:</strong> bread, eggs, milk, honey, and butter </p>
                     <p><strong>Category:</strong> Breakfast</p>
                     <p><strong>R10</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_breakfast/omelette.jpg" alt="eggs">
+                <div class="item">
+                    <img src="_images/_menu/_breakfast/omelette.jpg" alt="eggs of Silver Platter Catering">
                     <p><strong>Name:</strong> Omelette</p>
                     <p><strong>Description:</strong> This classic breakfast item is made with eggs, butter, salt, black pepper,and ham</p>
                     <p><strong>Category</strong> Breakfast</p>
                     <p><strong>R15</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_breakfast/fruit_juices.png" alt="juice">
+                <div class="item">
+                    <img src="_images/_menu/_breakfast/fruit_juices.png" alt="juice of Silver Platter Catering">
                     <p><strong>Name:</strong> Fruit Juice</p>
                     <p><strong>Description:</strong>Customers can choose from blue berries, strawberries, kiwi, and oranges to make their juice from.</p>
                     <p><strong>Category:</strong> Breakfast</p>
                     <p><strong> R10</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_breakfast/tea_milk.jpeg" alt="tea">
+                <div class="item">
+                    <img src="_images/_menu/_breakfast/tea_milk.jpeg" alt="tea of Silver Platter Catering">
                     <p><strong>Name:</strong>Rooibos Tea</p>
                     <p><strong>Description:</strong> Our intenational customers have the chance to taste South Africas Rooibos Tea</p>
                     <p><strong>Note:</strong> you can request for milk, sugar or any sweeteners.</p>
                     <p><strong>Category:</strong> Breakfast</p>
                     <p><strong>R10</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_breakfast/coffee.jpeg" alt="coffee">
+                <div class="item">
+                    <img src="_images/_menu/_breakfast/coffee.jpeg" alt="coffee of Silver Platter Catering">
                     <p><strong>Name:</strong> Coffee</p>
                     <p><strong>Description:</strong> coffee beans and water</p>
                     <p><strong>Note:</strong> you can request for milk, sugar or any sweeteners.</p>
                     <p><strong>Category:</strong> Breakfast</p>
                     <p><strong>R10</strong></p>
-                </article>
-            </div>
+                </div>
+            </section>
 
-            <div id="dinner" class="tabContent">
-                <h2>Dinner</h2>
-                <article class="item">
-                    <img src="_images/_menu/_dinner/spring_rolls.png" alt="rolls">
+            <section id="dinner">
+                <div class="item">
+                    <img src="_images/_menu/_dinner/spring_rolls.png" alt="rolls of Silver Platter Catering">
                     <p><strong>Name:</strong> Spring rolls</p>
                     <p><strong>Description: </strong> Spring rolls pastry, shredded chicken, carrots, oil, cabbage, spring onions, and flour paste.</p>
                     <p><strong>Category:</strong> Dinner(Starters)</p>
                     <p><strong>R20 </strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_dinner/fish_cakes.jpeg" alt="cakes">
+                <div class="item">
+                    <img src="_images/_menu/_dinner/fish_cakes.jpeg" alt="cakes of Silver Platter Catering">
                     <p><strong>Name:</strong> Fish Cakes</p>
                     <p><strong>Description:</strong> fish, mashed potatoes, eggs, salt, pepper, and breadcrumbs.</p>
                     <p><strong>Category:</strong> Dinner(Starters)</p>
                     <p><strong>R15</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_dinner/bbq.jpeg" alt="ribs">
+                <div class="item">
+                    <img src="_images/_menu/_dinner/bbq.jpeg" alt="ribs of Silver Platter Catering">
                     <p><strong>Name:</strong> BBQ Ribs and Chips</p>
                     <p><strong>Description:</strong> Pork ribs, olive oil, BBQ sauce, potatoes, salt, and pepper</p>
                     <p><strong>Category:</strong> Dinner(Main) </p>
                     <p><strong>R 60</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_dinner/lasagna.jpeg" alt="lasagna">
+                <div class="item">
+                    <img src="_images/_menu/_dinner/lasagna.jpeg" alt="lasagna of Silver Platter Catering">
                     <p><strong>Name:</strong> lasagna</p>
                     <p><strong>Description:</strong> lasagna noodles, tomatoes, basil, parsley, onions, garlic,cheese, eggs, salt, pepper</p>
                     <p><strong>Category:</strong> Dinner(Main) </p>
                     <p><strong>R 40</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_dinner/spaghetti_bolognese.jpeg" alt="spaghetti">
+                <div class="item">
+                    <img src="_images/_menu/_dinner/spaghetti_bolognese.jpeg" alt="spaghetti of Silver Platter Catering">
                     <p>Spaghetti bolognese</p>
                     <p><strong>Description:</strong> pasta, beef mince, onion, carrots, garlic, tomatoes, bay leaves, red wine</p>
                     <p><strong>Category:</strong> Dinner(Main)</p>
                     <p><strong>R 45</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_dinner/curry.jpeg" alt="curry">
+                <div class="item">
+                    <img src="_images/_menu/_dinner/curry.jpeg" alt="curry of Silver Platter Catering">
                     <p><strong>Name:</strong> Lentil curry and rice</p>
                     <p><strong>Description:</strong> lentils, onion, garlic, ginger, cariander, paprika, cocanut milk, oil, tomatoes, Basmati rice, water, salt, and olive oil</p>
                     <p><strong>Category:</strong> Dinner(Main)</p>
                     <p><strong>R 55</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_dinner/coleslaw.jpeg" alt="coleslaw">
+                <div class="item">
+                    <img src="_images/_menu/_dinner/coleslaw.jpeg" alt="coleslaw of Silver Platter Catering">
                     <p><strong>Name:</strong> Coleslaw</p>
                     <p><strong>Description:</strong> Cabbage, carrots, and mayo</p>
                     <p><strong>Category:</strong> Dinner(Slides)</p>
                     <p><strong>R20</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_dinner/pasta_salad.jpeg" alt="pasta salad">
+                <div class="item">
+                    <img src="_images/_menu/_dinner/pasta_salad.jpeg" alt="pasta salad of Silver Platter Catering">
                     <p><strong>Name:</strong> Pasta Salad</p>
                     <p><strong>Description:</strong> Macaroni, mayo, sugar, salt, pepper, apple cider, pasley, onion, and red pepper</p>
                     <p><strong>Category:</strong> Dinner(Slides)</p>
                     <p><strong>R35</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_dinner/apple_pie.jpeg" alt="apple pie">
+                <div class="item">
+                    <img src="_images/_menu/_dinner/apple_pie.jpeg" alt="apple pie of Silver Platter Catering">
                     <p><strong>Name:</strong> Apple Pie</p>
                     <p><strong>Description:</strong> Apples, brown sugar, flour, eggs, cinnamon, cream</p>
                     <p><strong>Category:</strong> Dinner(Desserts)</p>
                     <p><strong>R35</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_dinner/strawberry_shortcake.jpeg" alt="strawberries">
+                <div class="item">
+                    <img src="_images/_menu/_dinner/strawberry_shortcake.jpeg" alt="strawberries of Silver Platter Catering">
                     <p><strong>Name:</strong> Srawberry shortcake</p>
                     <p><strong>Description:</strong> strawberries, flour, sugar, backing powder, milk, Vanilla extract, and heavy cream</p>
                     <p><strong>Category:</strong> Dinner(Desserts)</p>
                     <p><strong>R45</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_dinner/mousse.jpeg" alt="mousse">
+                <div class="item">
+                    <img src="_images/_menu/_dinner/mousse.jpeg" alt="mousse of Silver Platter Catering">
                     <p><strong>Name:</strong> Chocolate mousse</p>
                     <p><strong>Desserts:</strong> chocolate, heavy cream, egg yolks, sugar</p>
                     <p><strong>Category:</strong> Dinner(Desserts)</p>
                     <p><strong>R20</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_dinner/sorbet.jpeg" alt="sorbet">
+                <div class="item">
+                    <img src="_images/_menu/_dinner/sorbet.jpeg" alt="sorbet of Silver Platter Catering">
                     <p><strong>Name:</strong> Blue and Black berry sorbet</p>
                     <p><strong>Description:</strong> Blue berry, black berry,sugar, and water</p>
                     <p><strong>Category:</strong> Dinner(Dinner)</p>
                     <p><strong>R25</strong></p>
-                </article>
-            </div>
+                </div>
+            </section>
 
-            <div id="lunch" class="tabContent">
-                <h2>Lunch Menu</h2>
-                <article class="item">
-                    <img src="_images/_menu/_lunch/burgers.png" alt="Burger">
+            <section id="lunch">
+                <div class="item">
+                    <img src="_images/_menu/_lunch/burgers.png" alt="Burger of Silver Platter Catering">
                     <p><strong>Name:</strong> Burgers and fries</p>
                     <p><strong>Description:</strong> ground beef, salt, pepper, eegs, cheese, buns, lettuce, tomatoes, onion,pickles.</p>
                     <p><strong>Category:</strong> Lunch</p>
                     <p><strong>R60</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_lunch/budda_bowl.jpg" alt="Budda bowl">
+                <div class="item">
+                    <img src="_images/_menu/_lunch/budda_bowl.jpg" alt="Budda bowl of Silver Platter Catering">
                     <p><strong>Name:</strong> Budda Bowl</p>
                     <p><strong>Description:</strong> sweet potatoes, olive oil, radishes, carrots, red cabbage, lemon, brown rice, and chickpees</p>
                     <p><strong>Category:</strong> Lunch</p>
                     <p><strong>R40</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_lunch/japanese_beef curry_rice.jpeg" alt="Rice">
+                <div class="item">
+                    <img src="_images/_menu/_lunch/japanese_beef curry_rice.jpeg" alt="Rice of Silver Platter Catering">
                     <p><strong>Name:</strong> Japannesse beef curry Rice</p>
                     <p><strong>Description:</strong> beef, onions, carrot, potatoes, broth, and rice</p>
                     <p><strong>Category:</strong> Lunch</p>
                     <p><strong>R50</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_lunch/poke_Bowl.png" alt="poke">
+                <div class="item">
+                    <img src="_images/_menu/_lunch/poke_Bowl.png" alt="poke of Silver Platter Catering">
                     <p><strong>Name:</strong> Poke Bowl</p>
                     <p><strong>Description:</strong> This Hawaiian meal is made with cubed salmon, tuna, sushi rice, avocado, radishes,shelled edamame beans, and sprinkled with spring onions and sesame seeds. </p>
                     <p><strong>Category:</strong> Lunch</p>
                     <p><strong>R35</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_lunch/smoothie.jpg" alt="smoothie">
+                <div class="item">
+                    <img src="_images/_menu/_lunch/smoothie.jpg" alt="smoothie of Silver Platter Catering">
                     <p><strong>Name:</strong> Smoothie</p>
                     <p><strong>Description:</strong> Milk, coconut and fruit</p>
                     <p><strong>Category:</strong> Lunch</p>
                     <p><strong>R20</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_lunch/cuban_sandwich.jpg" alt="sandwich">
+                <div class="item">
+                    <img src="_images/_menu/_lunch/cuban_sandwich.jpg" alt="sandwich of Silver Platter Catering">
                     <p><strong>Name:<strong> Cuban sandwich</p>
                     <p><strong>Description:</strong> Bread, ham, cheese, and pickles</p>
                     <p><strong>Category:</strong> Lunch</p>
                     <p><strong>R30</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_lunch/croque_monsieur.png" alt="french">
+                <div class="item">
+                    <img src="_images/_menu/_lunch/croque_monsieur.png" alt="french of Silver Platter Catering">
                     <p><strong>Name:</strong> Croque Monsieur</p>
                     <p><strong>Description</strong> bread, flour, milk, salt, ham, cheese, and butter</p>
                     <p><strong>Category:</strong> Lunch</p>
                     <p><strong>R45</strong></p>
-                </article>
+                </div>
 
-                <article class="item">
-                    <img src="_images/_menu/_lunch/shepards_pie.png" alt="pie">
+                <div class="item">
+                    <img src="_images/_menu/_lunch/shepards_pie.png" alt="pie of Silver Platter Catering">
                     <p><strong>Name:</strong> Shepards pie</p>
                     <p><strong>Description:</strong> Made with potatoes, ground beef, carrots, peas, corn, and green beans this meal is great for family gatherings and holidays.</p>
                     <p><strong>Category:</strong> Lunch</p>
                     <p><strong>R50</strong></p>
-                </article>
-            </div>
-        </section>
+                </div>
+            </section>
+        </div>
     </main> 
 
     <footer>
@@ -309,20 +312,271 @@
         </div>    
     </footer>
     <script>
-    $(document).ready(function() {
-        $('.tabBtn').click(function() {
-            // Remove active from all buttons
-            $('.tabBtn').removeClass('active');
-            $(this).addClass('active');
+        const menuItems = [
+            {
+                name: "Charlie's Hot Chocolate",
+                description: "Charlie's hot chocolate is made with chocolate, hot water, and includes marshmallows.",
+                category: "Breakfast",
+                price: 20,
+                image: "_images/_menu/_breakfast/hot_chocolate.jpg"
+            },
+            {
+                name: "Honey Dipped Pancakes",
+                description: "Honey dipped pancakes are fried till golden, dressed with honey, blueberries, raspberries, and a bit of cream.",
+                category: "Breakfast",
+                price: 21,
+                image: "_images/_menu/_breakfast/pancake_recipe.jpg"
+            },
+            {
+                name: "Granola Bowl",
+                description: "Made from strawberries, blueberries, nuts, low-fat yogurt, and granola for a refreshing and healthy start.",
+                category: "Breakfast",
+                price: 20,
+                image: "_images/_menu/_breakfast/granola.png"
+            },
+            {
+                name: "Fruit Platter",
+                description: "Includes grapes, oranges, watermelon, blueberries, strawberries, peaches, and cherries — styled beautifully on a platter.",
+                category: "Breakfast",
+                price: 30,
+                image: "_images/_menu/_breakfast/fruit_plater.jpg"
+            },
+            {
+                name: "Croissants",
+                description: "Made with flour, eggs, milk, yeast, sugar, salt, water, and butter — baked to a golden color.",
+                category: "Breakfast",
+                price: 40,
+                image: "_images/_menu/_breakfast/croissants.jpeg"
+            },
+            {
+                name: "Vanilla Muffins",
+                description: "Made with flour, vanilla extract, baking soda, butter, sugar, eggs, and milk for a sweet treat.",
+                category: "Breakfast",
+                price: 25,
+                image: "_images/_menu/_breakfast/vanilla_muffins.png"
+            },
+            {
+                name: "French Toast",
+                description: "Bread, eggs, milk, honey, and butter — a timeless breakfast favorite.",
+                category: "Breakfast",
+                price: 10,
+                image: "_images/_menu/_breakfast/french_toast.jpg"
+            },
+            {
+                name: "Omelette",
+                description: "Classic breakfast made with eggs, butter, salt, black pepper, and ham.",
+                category: "Breakfast",
+                price: 15,
+                image: "_images/_menu/_breakfast/omelette.jpg"
+            },
+            {
+                name: "Fruit Juice",
+                description: "Customers can choose from blueberries, strawberries, kiwi, and oranges for a fresh juice blend.",
+                category: "Breakfast",
+                price: 10,
+                image: "_images/_menu/_breakfast/fruit_juices.png"
+            },
+            {
+                name: "Rooibos Tea",
+                description: "Enjoy South Africa’s famous Rooibos tea. Milk, sugar, or sweeteners available on request.",
+                category: "Breakfast",
+                price: 10,
+                image: "_images/_menu/_breakfast/tea_milk.jpeg"
+            },
+            {
+                name: "Coffee",
+                description: "Made with premium coffee beans and hot water. Milk, sugar, or sweeteners available on request.",
+                category: "Breakfast",
+                price: 10,
+                image: "_images/_menu/_breakfast/coffee.jpeg"
+            },
+            {
+                name: "Spring Rolls",
+                description: "Spring roll pastry, shredded chicken, carrots, oil, cabbage, spring onions, and flour paste.",
+                category: "Dinner (Starters)",
+                price: 20,
+                image: "_images/_menu/_dinner/spring_rolls.png"
+            },
+            {
+                name: "Fish Cakes",
+                description: "Fish, mashed potatoes, eggs, salt, pepper, and breadcrumbs.",
+                category: "Dinner (Starters)",
+                price: 15,
+                image: "_images/_menu/_dinner/fish_cakes.jpeg"
+            },
+            {
+                name: "BBQ Ribs and Chips",
+                description: "Pork ribs, olive oil, BBQ sauce, potatoes, salt, and pepper.",
+                category: "Dinner (Main)",
+                price: 60,
+                image: "_images/_menu/_dinner/bbq.jpeg"
+            },
+            {
+                name: "Lasagna",
+                description: "Lasagna noodles, tomatoes, basil, parsley, onions, garlic, cheese, eggs, salt, and pepper.",
+                category: "Dinner (Main)",
+                price: 40,
+                image: "_images/_menu/_dinner/lasagna.jpeg"
+            },
+            {
+                name: "Spaghetti Bolognese",
+                description: "Pasta, beef mince, onion, carrots, garlic, tomatoes, bay leaves, and red wine.",
+                category: "Dinner (Main)",
+                price: 45,
+                image: "_images/_menu/_dinner/spaghetti_bolognese.jpeg"
+            },
+            {
+                name: "Lentil Curry and Rice",
+                description: "Lentils, onion, garlic, ginger, coriander, paprika, coconut milk, tomatoes, basmati rice, and olive oil.",
+                category: "Dinner (Main)",
+                price: 55,
+                image: "_images/_menu/_dinner/curry.jpeg"
+            },
+            {
+                name: "Coleslaw",
+                description: "Cabbage, carrots, and mayo.",
+                category: "Dinner (Sides)",
+                price: 20,
+                image: "_images/_menu/_dinner/coleslaw.jpeg"
+            },
+            {
+                name: "Pasta Salad",
+                description: "Macaroni, mayo, sugar, salt, pepper, apple cider, parsley, onion, and red pepper.",
+                category: "Dinner (Sides)",
+                price: 35,
+                image: "_images/_menu/_dinner/pasta_salad.jpeg"
+            },
+            {
+                name: "Apple Pie",
+                description: "Apples, brown sugar, flour, eggs, cinnamon, and cream.",
+                category: "Dinner (Desserts)",
+                price: 35,
+                image: "_images/_menu/_dinner/apple_pie.jpeg"
+            },
+            {
+                name: "Strawberry Shortcake",
+                description: "Strawberries, flour, sugar, baking powder, milk, vanilla extract, and heavy cream.",
+                category: "Dinner (Desserts)",
+                price: 45,
+                image: "_images/_menu/_dinner/strawberry_shortcake.jpeg"
+            },
+            {
+                name: "Chocolate Mousse",
+                description: "Chocolate, heavy cream, egg yolks, and sugar.",
+                category: "Dinner (Desserts)",
+                price: 20,
+                image: "_images/_menu/_dinner/mousse.jpeg"
+            },
+            {
+                name: "Blue and Black Berry Sorbet",
+                description: "Blueberry, blackberry, sugar, and water.",
+                category: "Dinner (Desserts)",
+                price: 25,
+                image: "_images/_menu/_dinner/sorbet.jpeg"
+            },
+            {
+                name: "Burgers and Fries",
+                description: "Ground beef, salt, pepper, eggs, cheese, buns, lettuce, tomatoes, onion, and pickles.",
+                category: "Lunch",
+                price: 60,
+                image: "_images/_menu/_lunch/burgers.png"
+            },
+            {
+                name: "Budda Bowl",
+                description: "Sweet potatoes, olive oil, radishes, carrots, red cabbage, lemon, brown rice, and chickpeas.",
+                category: "Lunch",
+                price: 40,
+                image: "_images/_menu/_lunch/budda_bowl.jpg"
+            },
+            {
+                name: "Japanese Beef Curry Rice",
+                description: "Beef, onions, carrots, potatoes, broth, and rice.",
+                category: "Lunch",
+                price: 50,
+                image: "_images/_menu/_lunch/japanese_beef curry_rice.jpeg"
+            },
+            {
+                name: "Poke Bowl",
+                description: "Cubed salmon, tuna, sushi rice, avocado, radishes, edamame beans, spring onions, and sesame seeds.",
+                category: "Lunch",
+                price: 35,
+                image: "_images/_menu/_lunch/poke_Bowl.png"
+            },
+            {
+                name: "Smoothie",
+                description: "Milk, coconut, and fruit.",
+                category: "Lunch",
+                price: 20,
+                image: "_images/_menu/_lunch/smoothie.jpg"
+            },
+            {
+                name: "Cuban Sandwich",
+                description: "Bread, ham, cheese, and pickles.",
+                category: "Lunch",
+                price: 30,
+                image: "_images/_menu/_lunch/cuban_sandwich.jpg"
+            },
+            {
+                name: "Croque Monsieur",
+                description: "Bread, flour, milk, salt, ham, cheese, and butter.",
+                category: "Lunch",
+                price: 45,
+                image: "_images/_menu/_lunch/croque_monsieur.png"
+            },
+            {
+                name: "Shepherd’s Pie",
+                description: "Potatoes, ground beef, carrots, peas, corn, and green beans — perfect for gatherings.",
+                category: "Lunch",
+                price: 50,
+                image: "_images/_menu/_lunch/shepards_pie.png"
+            }
+        ];
 
-            // Hide all tab contents
-            $('.tabContent').removeClass('active').hide();
+        // ===== DYNAMIC MENU SCRIPT =====
+        const menuContainer = document.getElementById("menu");
 
-            // Show the selected tab
-            const tabToShow = $(this).data('tab');
-            $('#' + tabToShow).fadeIn().addClass('active'); // fade effect
+        // Render items into your existing grid
+        function renderMenuItems(items) {
+            menuContainer.innerHTML = "";
+            items.forEach(item => {
+                const card = document.createElement("article");
+                card.classList.add("item"); // keeps your CSS design
+                card.innerHTML = `
+                    <img src="${item.image}" alt="${item.name}">
+                    <h3>${item.name}</h3>
+                    <p>${item.description}</p>
+                    <p><strong>${item.category}<strong></p>
+                    <p><strong>R${item.price}</strong></p>
+        `       ;
+                menuContainer.appendChild(card);
+            });
+        }
+
+        // Search filter
+        document.getElementById("searchBox").addEventListener("input", function() {
+            const term = this.value.toLowerCase();
+            const filtered = menuItems.filter(item =>
+                item.name.toLowerCase().includes(term) ||
+                item.category.toLowerCase().includes(term)
+            );
+            renderMenuItems(filtered);
         });
-    });
+
+        // Sort options
+        document.getElementById("sortSelect").addEventListener("change", function() {
+            let sorted = [...menuItems];
+            if (this.value === "name") {
+                sorted.sort((a, b) => a.name.localeCompare(b.name));
+            } else if (this.value === "priceLow") {
+                sorted.sort((a, b) => a.price - b.price);
+            } else if (this.value === "priceHigh") {
+                sorted.sort((a, b) => b.price - a.price);
+            }
+            renderMenuItems(sorted);
+        });
+
+        // Load all items on page load
+        window.addEventListener("DOMContentLoaded", () => renderMenuItems(menuItems));
     </script>
 </body>
 </html>
